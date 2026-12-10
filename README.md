@@ -1,2 +1,2 @@
-# Comunicaci-n-redacci-n
+# Comunicacion-redaccion
 Ejercicios de clase
