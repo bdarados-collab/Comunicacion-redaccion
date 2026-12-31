@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Memorice interactivo para relacionar conceptos y definiciones sobre el correo electrónico y la comunicación. Actividad breve de cierre, con retroalimentación y nuevos intentos.">
+  <meta name="theme-color" content="#243a6b">
+  <title>Memorice · Correo y comunicación</title>
+  <style>
+    :root{color-scheme:light;--page:#f3f5fc;--ink:#20304f;--muted:#53627a;--navy:#243a6b;--blue:#355bd2;--line:#d8dfed;--soft:#edf1ff;--green:#176346;--green-bg:#eaf7ef;--amber:#795015;--amber-bg:#fff4dc;--rose:#a4494d}
+    *{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit;touch-action:manipulation}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2}h1{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.04em}h2{font-size:1.5rem;letter-spacing:-.025em}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid #b85b08;outline-offset:4px}[hidden]{display:none!important}svg{vertical-align:middle;flex-shrink:0}.wrap{max-width:1100px;padding:0 25px;margin:0 auto}.topbar{background:var(--navy);color:#fff}.topbar .wrap{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:10px;align-items:center;font-weight:650;font-size:.9375rem}.brand svg{background:#ffffff1c;border:1px solid #ffffff44;border-radius:9px;padding:7px;width:35px;height:35px}.top-tag{border:1px solid #ffffff55;border-radius:20px;padding:5px 11px;font-size:.8125rem}.intro{padding:27px 0 23px}.eyebrow{font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);font-weight:750;margin-bottom:8px}.intro p{color:var(--muted);margin-top:10px;max-width:800px}.setup{background:#fff;border:1px solid var(--line);border-radius:22px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}.how-to{padding:30px;border-right:1px solid var(--line)}.how-to ol{padding-left:24px;margin:17px 0 20px}.how-to li{margin:10px 0;padding-left:4px}.how-to li::marker{font-weight:750;color:var(--blue)}.example{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:390px}.example-card{border-radius:13px;border:1px solid #becbea;min-height:120px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;padding:15px;text-align:center;background:var(--soft)}.example-card:last-child{background:#e8f5f4;border-color:#acd2d0}.example-card small{font-size:.8125rem;color:#455576}.example-card strong{font-size:1.1rem;line-height:1.45}.example-card:last-child strong{font-weight:550;font-size:1rem}.mode-picker{padding:30px;background:#fafbff}fieldset{border:0;margin:0;padding:0}legend{font-weight:750;font-size:1.15rem;margin-bottom:16px;padding:0}.mode-option{display:flex;gap:13px;padding:16px;background:#fff;border:1px solid #bcc9e1;border-radius:13px;cursor:pointer;align-items:flex-start;margin-bottom:13px}.mode-option:has(input:checked){border:2px solid var(--blue);padding:15px;background:var(--soft)}.mode-option input{accent-color:var(--blue);width:20px;height:20px;margin-top:4px;flex-shrink:0}.mode-option strong{display:block}.mode-option small{display:block;color:var(--muted);font-size:.875rem;margin-top:3px}.btn{min-height:46px;padding:11px 18px;border-radius:10px;font-weight:650;line-height:1.35;border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--blue);color:#fff}.primary:hover{background:#2745a3}.secondary{background:#fff;border:1px solid #aabbd9;color:#294582}.secondary:hover{background:var(--soft)}.full{width:100%}.play-note{font-size:.875rem;color:var(--muted);margin-top:14px}.no-script{border:1px solid #ccac67;border-radius:13px;background:var(--amber-bg);padding:20px;margin-bottom:20px}.game-top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:16px}.stats{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.stat{padding:9px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;gap:9px;align-items:baseline;font-size:.875rem}.stat strong{color:var(--blue);font-size:1.2rem;font-variant-numeric:tabular-nums}.game-actions{display:flex;gap:9px}.game-actions .btn{font-size:.875rem;min-height:44px;padding:9px 13px}.feedback{border:1px solid #bdcbea;border-radius:14px;padding:16px 19px;background:#edf1ff;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px;min-height:88px;scroll-margin-top:16px}.feedback h2{font-size:1.05rem;margin-bottom:4px;letter-spacing:0}.feedback p{font-size:.9375rem;line-height:1.5}.feedback.success{background:var(--green-bg);color:var(--green);border-color:#96c3a8}.feedback.retry{background:var(--amber-bg);color:var(--amber);border-color:#dbb979}.feedback .btn{white-space:nowrap;background:#fff;border:1px solid currentColor;color:var(--amber);font-size:.875rem}.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.memory-card{border:0;border-radius:15px;position:relative;min-width:0;height:auto;min-height:144px;background:transparent;padding:0;perspective:900px;-webkit-tap-highlight-color:transparent;text-align:center}.card-inner{position:relative;display:grid;min-height:inherit;width:100%;height:100%;transition:transform .3s ease;transform-style:preserve-3d}.memory-card.is-open .card-inner,.memory-card.is-matched .card-inner{transform:rotateY(180deg)}.card-back,.card-front{position:relative;grid-area:1/1;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:15px;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:16px;overflow:hidden}.card-back{background:#3857b1;border:1px solid #2f4b9e;color:white;box-shadow:0 3px 0 #243d85}.memory-card[data-kind="definition"] .card-back{background:#287478;border-color:#226267;box-shadow:0 3px 0 #1b575b}.card-back::before,.card-back::after{content:'';position:absolute;width:130px;height:130px;border:1px solid #ffffff17;border-radius:50%;transform:rotate(15deg);pointer-events:none}.card-back::before{left:-58px;top:-62px}.card-back::after{right:-55px;bottom:-60px}.card-symbol{display:grid;place-items:center;border:1px solid #ffffff55;border-radius:12px;width:45px;height:45px;background:#ffffff12;margin-bottom:9px}.card-symbol svg{width:24px;height:24px}.card-kind{font-weight:650;font-size:.8125rem;letter-spacing:.015em}.card-number{position:absolute;top:9px;right:12px;font-variant-numeric:tabular-nums;font-size:.75rem;color:#ffffffdd}.card-front{transform:rotateY(180deg);background:white;border:2px solid #8ba4e4;color:var(--ink);gap:7px;box-shadow:0 3px 0 #d6dff1}.memory-card[data-kind="definition"] .card-front{border-color:#79aeb1}.face-type{color:var(--blue);font-size:.75rem;font-weight:750;letter-spacing:.05em;text-transform:uppercase;line-height:1.2}.memory-card[data-kind="definition"] .face-type{color:#226a6e}.face-text{font-size:1rem;line-height:1.4;overflow-wrap:anywhere}.memory-card[data-kind="concept"] .face-text{font-weight:700;font-size:1.16rem}.memory-card:enabled:hover:not(.is-open) .card-back{filter:brightness(1.07)}.memory-card.is-matched .card-front{border-color:#49936e;background:#edf8f1;box-shadow:0 3px 0 #bfdbca}.memory-card.is-matched .face-type{color:var(--green)}.memory-card.is-matched .face-type::before{content:'✓ '}.memory-card.is-matched .face-text{color:#225e42}.memory-card:disabled{opacity:1}.board-note{font-size:.875rem;color:var(--muted);margin:16px 0 0}.progress-track{height:6px;border-radius:20px;background:#dce4f2;margin-top:17px;overflow:hidden}.progress-track span{display:block;height:100%;background:#31926a;width:0;transition:width .2s ease}.finish{background:#fff;border:1px solid #a5cbb5;border-radius:21px;padding:28px;margin-bottom:22px;scroll-margin-top:16px}.finish h2{color:var(--green);font-size:1.7rem}.finish>p{margin-top:12px;max-width:800px}.finish-score{font-weight:650;color:var(--green)}.finish-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}.closure{margin-top:23px;padding:15px 18px;background:#f0f4ff;border-radius:12px}.closure h3{font-size:1rem}.closure p{margin-top:5px;font-size:.9375rem}.review{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}.review summary{cursor:pointer;padding:8px 0;min-height:44px;font-weight:650;color:#294582}.review dl{display:grid;grid-template-columns:1fr 1fr;gap:15px 24px;margin:14px 0 0}.review dt{font-weight:750;font-size:.9375rem;margin-bottom:3px}.review dd{color:var(--muted);font-size:.9375rem;margin:0}.footer{display:flex;justify-content:space-between;gap:15px;font-size:.8125rem;color:var(--muted);padding-top:24px;padding-bottom:27px}.skip{position:absolute;top:-100px;left:15px;z-index:8;background:#fff;border:2px solid var(--blue);padding:10px 16px}.skip:focus{top:9px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:800px){.setup{grid-template-columns:1fr}.how-to{border-right:0;border-bottom:1px solid var(--line)}.how-to ol{margin-bottom:0}.example{display:none}.mode-picker{padding:25px}.how-to{padding:25px}.intro{padding-top:23px}.game-top{align-items:flex-start}.game-actions{flex-direction:column}.stat{padding:8px 12px}.memory-card{min-height:158px}.card-front,.card-back{padding:12px}.memory-card[data-kind="concept"] .face-text{font-size:1.0625rem}.face-text{font-size:1rem}.board{gap:10px}}
+    @media(max-width:620px){.wrap{padding-left:16px;padding-right:16px}.brand{font-size:.875rem;gap:8px}.top-tag{font-size:.75rem}.topbar .wrap{min-height:58px}.intro{padding:22px 0 20px}.intro p{font-size:.9375rem}.game-top{display:block}.game-actions{flex-direction:row;margin-top:12px;justify-content:space-between}.game-actions .btn{flex:1}.stats{justify-content:space-between;gap:8px}.stat{flex:1;justify-content:center}.feedback{display:block;padding:15px;min-height:96px}.feedback .btn{margin-top:12px;width:100%}.board{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.memory-card{min-height:190px}.card-front,.card-back{padding:11px 9px}.face-text{line-height:1.35}.memory-card[data-kind="concept"] .face-text{font-size:1rem}.face-type{font-size:.6875rem}.card-symbol{width:39px;height:39px}.finish{padding:22px}.finish-actions .btn{flex:1}.review dl{grid-template-columns:1fr}.footer{flex-direction:column;gap:5px}}
+    @media(max-width:400px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.memory-card{min-height:164px}.face-type{font-size:.75rem}.card-front,.card-back{padding:13px}.top-tag{padding:5px 8px}.stat{font-size:.8125rem;gap:7px}.stat strong{font-size:1.1rem}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al juego</a>
+  <header class="topbar"><div class="wrap"><div class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Aula de Comunicación</div><span class="top-tag">Actividad de cierre</span></div></header>
+  <main class="wrap" id="main">
+    <div class="intro"><p class="eyebrow">Una pausa para recordar</p><h1>Memorice de comunicación</h1><p>Relaciona cada concepto con su definición. Una actividad breve para cambiar el ritmo y repasar lo aprendido.</p></div>
+    <noscript><div class="no-script"><strong>Este memorice necesita JavaScript.</strong><p>Descarga el archivo y ábrelo en un navegador con JavaScript activado para jugar.</p></div></noscript>
+    <section class="setup" id="setup" aria-labelledby="how-title">
+      <div class="how-to"><h2 id="how-title">Encuentra las parejas</h2><ol><li>Da vuelta una carta de <strong>concepto</strong> y una de <strong>definición</strong>.</li><li>Si corresponden, la pareja queda descubierta y recibes una explicación.</li><li>Si no corresponden, lee las cartas y pulsa <strong>Seguir intentando</strong> para ocultarlas.</li></ol><div class="example" aria-label="Ejemplo de pareja: Asunto y Resume el contenido del correo"><div class="example-card"><small>CONCEPTO</small><strong>Asunto</strong></div><div class="example-card"><small>DEFINICIÓN</small><strong>Resume el contenido del correo.</strong></div></div></div>
+      <div class="mode-picker"><fieldset><legend>Elige tu partida</legend><label class="mode-option"><input type="radio" name="mode" value="6"><span><strong>Cierre rápido · 6 parejas</strong><small>12 cartas sobre las partes del correo electrónico.</small></span></label><label class="mode-option"><input type="radio" name="mode" value="8" checked><span><strong>Repaso combinado · 8 parejas</strong><small>16 cartas: correo electrónico + emisor y receptor.</small></span></label></fieldset><button type="button" class="btn primary full" id="start">Comenzar el memorice</button><p class="play-note">Aproximadamente 3–5 minutos. Sin cronómetro: juega a tu ritmo, individualmente o con tu curso.</p></div>
+    </section>
+
+    <section id="game" aria-label="Partida de memorice" hidden>
+      <div class="game-top"><div class="stats" aria-label="Avance de la partida"><div class="stat"><span>Parejas</span><strong id="pairs-score">0 / 8</strong></div><div class="stat"><span>Intentos</span><strong id="attempts-score">0</strong></div></div><div class="game-actions"><button type="button" class="btn secondary" id="restart">Reiniciar partida</button><button type="button" class="btn secondary" id="change-mode">Cambiar cantidad</button></div></div>
+      <section class="finish" id="finish" tabindex="-1" aria-labelledby="finish-title" hidden><h2 id="finish-title">¡Memoria activada!</h2><p class="finish-score" id="finish-score"></p><p>Relacionaste todos los conceptos con sus definiciones. Ya puedes volver a la clase con las ideas más frescas.</p><div class="finish-actions"><button type="button" class="btn primary" id="play-again">Volver a jugar</button><button type="button" class="btn secondary" id="finish-mode">Elegir otra cantidad</button></div><div class="closure"><h3>Una frase para cerrar</h3><p>Comparte con alguien: ¿qué revisarías antes de enviar un correo formal?</p></div><details class="review"><summary>Repasar las parejas encontradas</summary><dl id="review-list"></dl></details></section>
+      <div id="feedback" class="feedback" tabindex="-1"><div id="feedback-message" role="status" aria-atomic="true"><h2 id="feedback-title">Da vuelta dos cartas</h2><p id="feedback-description">Busca un concepto y la definición que le corresponde.</p></div><button type="button" class="btn" id="continue" hidden>Seguir intentando</button></div>
+      <div class="board" id="board" role="group" aria-label="Cartas del memorice"></div>
+      <div class="progress-track" id="progress" role="progressbar" aria-label="Parejas encontradas" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progress-fill"></span></div>
+      <p class="board-note">Cada dos cartas descubiertas cuentan como un intento. También puedes jugar con Tab y Enter.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Sin límite de tiempo · Puedes volver a jugar</span><span>Sin registro · Los resultados no se envían</span></footer>
+
+  <script>
+  (() => {
+    'use strict';
+    const $ = id => document.getElementById(id);
+    const pairs = [
+      {id:'destinatario',concept:'Destinatario',definition:'Campos PARA, CC y CCO: indican a quién se envía el correo.',feedback:'PARA indica el receptor principal; CC envía una copia visible y CCO oculta a los destinatarios de esa copia.'},
+      {id:'asunto',concept:'Asunto',definition:'Línea que resume en pocas palabras el contenido del mensaje.',feedback:'El asunto anticipa la idea central. Por ejemplo: «Solicitud de reunión para revisar informe».'},
+      {id:'encabezado',concept:'Encabezado',definition:'Saludo formal con nombre o cargo; termina con dos puntos.',feedback:'El saludo formal termina con dos puntos. Por ejemplo: «Estimada profesora Morales:».'},
+      {id:'cuerpo',concept:'Cuerpo',definition:'Parte donde se desarrolla el contenido y se explican los detalles.',feedback:'El cuerpo presenta el motivo, aporta detalles y señala la respuesta esperada. Conviene organizarlo en párrafos.'},
+      {id:'cierre',concept:'Despedida y firma',definition:'Cierre cortés, nombre y datos de contacto.',feedback:'«Saludos cordiales» es una despedida. La firma incorpora el nombre, cargo o carrera y el contacto necesario.'},
+      {id:'adjuntos',concept:'Archivos adjuntos',definition:'Documentos o archivos que acompañan al correo electrónico.',feedback:'Los adjuntos acompañan al mensaje. Antes de enviar, revisa que hayas añadido los documentos que mencionas.'},
+      {id:'emisor',concept:'Emisor',definition:'Persona que crea y envía un mensaje.',feedback:'En la comunicación, el emisor produce y envía el mensaje. En un correo, es quien lo escribe y lo envía.'},
+      {id:'receptor',concept:'Receptor',definition:'Persona que recibe e interpreta un mensaje.',feedback:'El receptor recibe e interpreta el mensaje. Cuando responde, asume el papel de emisor en esa nueva intervención.'}
+    ];
+    let activePairs = [], deck = [], selected = [], matched = new Set(), attempts = 0, waiting = false, finished = false;
+    let lastSecond = null;
+    const buttons = new Map();
+    const icon = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="13" height="16" rx="2"/><path d="M16 7h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3M7 9h5M7 13h5"/></svg>';
+    function shuffle(cards){
+      const result = [...cards];
+      for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
+      return result;
+    }
+    function say(type,title,description){
+      $('feedback').className='feedback'+(type?' '+type:'');
+      $('feedback-title').textContent=title;
+      $('feedback-description').textContent=description;
+    }
+    function syncStats(){
+      $('pairs-score').textContent=matched.size+' / '+activePairs.length;
+      $('attempts-score').textContent=String(attempts);
+      $('progress').setAttribute('aria-valuemax',String(activePairs.length));
+      $('progress').setAttribute('aria-valuenow',String(matched.size));
+      $('progress-fill').style.width=(matched.size/activePairs.length*100)+'%';
+    }
+    function setCardState(card,open,isMatched=false){
+      const button=buttons.get(card.uid);
+      button.classList.toggle('is-open',open);
+      button.classList.toggle('is-matched',isMatched);
+      button.setAttribute('aria-pressed',String(open||isMatched));
+      button.querySelector('.card-front').setAttribute('aria-hidden',String(!open&&!isMatched));
+      const kind=card.kind==='concept'?'Concepto':'Definición';
+      button.setAttribute('aria-label','Carta '+(card.position+1)+'. '+kind+(open||isMatched?': '+card.text+(isMatched?(/[.!?]$/.test(card.text)?' ':'. ')+'Pareja encontrada.':''):' '+(card.kind==='concept'?'oculto.':'oculta.')));
+      button.disabled=isMatched;
+    }
+    function buildBoard(){
+      const board=$('board');board.replaceChildren();buttons.clear();
+      deck.forEach((card,index)=>{
+        card.position=index;
+        const button=document.createElement('button');
+        button.type='button';button.className='memory-card';button.dataset.card=card.uid;button.dataset.kind=card.kind;
+        button.setAttribute('aria-pressed','false');
+        button.setAttribute('aria-label','Carta '+(index+1)+'. '+(card.kind==='concept'?'Concepto oculto.':'Definición oculta.'));
+        const inner=document.createElement('span');inner.className='card-inner';
+        const back=document.createElement('span');back.className='card-back';back.setAttribute('aria-hidden','true');
+        const symbol=document.createElement('span');symbol.className='card-symbol';symbol.innerHTML=icon;
+        const number=document.createElement('span');number.className='card-number';number.textContent=String(index+1).padStart(2,'0');
+        const kind=document.createElement('span');kind.className='card-kind';kind.textContent=card.kind==='concept'?'Concepto':'Definición';
+        back.append(number,symbol,kind);
+        const front=document.createElement('span');front.className='card-front';front.setAttribute('aria-hidden','true');
+        const type=document.createElement('span');type.className='face-type';type.textContent=card.kind==='concept'?'Concepto':'Definición';
+        const text=document.createElement('span');text.className='face-text';text.textContent=card.text;
+        front.append(type,text);inner.append(back,front);button.append(inner);
+        button.addEventListener('click',()=>select(card));
+        buttons.set(card.uid,button);board.append(button);
+      });
+    }
+    function start(count){
+      activePairs=pairs.slice(0,count);
+      deck=shuffle(activePairs.flatMap(pair=>[
+        {uid:pair.id+'-concept',pairId:pair.id,kind:'concept',text:pair.concept},
+        {uid:pair.id+'-definition',pairId:pair.id,kind:'definition',text:pair.definition}
+      ]));
+      selected=[];matched=new Set();attempts=0;waiting=false;finished=false;lastSecond=null;
+      $('setup').hidden=true;$('game').hidden=false;$('finish').hidden=true;$('feedback').hidden=false;$('continue').hidden=true;
+      document.querySelectorAll('input[name="mode"]').forEach(input=>input.checked=Number(input.value)===count);
+      say('','Da vuelta dos cartas','Busca una carta de concepto y la definición que le corresponde.');
+      buildBoard();syncStats();buttons.get(deck[0].uid).focus();
+      $('game').scrollIntoView({block:'start',behavior:'auto'});
+    }
+    function select(card){
+      if(waiting||finished||matched.has(card.pairId)||selected.includes(card))return;
+      selected.push(card);setCardState(card,true);
+      if(selected.length===1){
+        say('','Ahora busca su pareja',card.kind==='concept'?'Descubre una carta de definición que corresponda a este concepto.':'Descubre una carta de concepto que corresponda a esta definición.');
+        return;
+      }
+      attempts++;lastSecond=card;
+      const first=selected[0],second=selected[1];
+      if(first.pairId===second.pairId){
+        matched.add(first.pairId);
+        selected.forEach(c=>setCardState(c,true,true));selected=[];syncStats();
+        const pair=activePairs.find(p=>p.id===first.pairId);
+        say('success','¡Pareja encontrada! '+pair.concept,pair.feedback);
+        if(matched.size===activePairs.length){endGame();return;}
+        $('feedback').focus();$('feedback').scrollIntoView({block:'nearest',behavior:'auto'});
+      }else{
+        waiting=true;syncStats();
+        if(first.kind===second.kind){
+          say('retry','Busca un concepto y una definición','Estas dos cartas son del mismo tipo. Lee sus textos y recuerda su ubicación; después pulsa «Seguir intentando».');
+        }else{
+          const concept=selected.find(c=>c.kind==='concept');
+          const correct=activePairs.find(p=>p.id===concept.pairId);
+          say('retry','Todavía no forman pareja',correct.concept+': '+correct.definition+' Lee las cartas y recuerda dónde están antes de seguir.');
+        }
+        $('continue').hidden=false;
+        for(const c of deck)if(!matched.has(c.pairId))buttons.get(c.uid).disabled=true;
+        $('continue').focus();$('feedback').scrollIntoView({block:'nearest',behavior:'auto'});
+      }
+    }
+    function continueGame(){
+      if(!waiting)return;
+      selected.forEach(card=>setCardState(card,false));selected=[];waiting=false;
+      for(const c of deck)buttons.get(c.uid).disabled=matched.has(c.pairId);
+      $('continue').hidden=true;say('','Prueba una nueva pareja','Las cartas conservan su ubicación. Busca un concepto y su definición.');
+      const next=deck.find(c=>!matched.has(c.pairId)&&c.position>lastSecond.position)||deck.find(c=>!matched.has(c.pairId));
+      if(next)buttons.get(next.uid).focus({preventScroll:true});
+    }
+    function endGame(){
+      finished=true;$('finish').hidden=false;$('feedback').hidden=true;$('continue').hidden=true;
+      $('finish-score').textContent='Encontraste '+activePairs.length+' parejas en '+attempts+' '+(attempts===1?'intento.':'intentos.');
+      const list=$('review-list');list.replaceChildren();
+      activePairs.forEach(pair=>{const row=document.createElement('div'),term=document.createElement('dt'),definition=document.createElement('dd');term.textContent=pair.concept;definition.textContent=pair.definition;row.append(term,definition);list.append(row);});
+      document.querySelector('.review').open=false;
+      $('finish').focus();$('finish').scrollIntoView({block:'start',behavior:'auto'});
+    }
+    function changeMode(){
+      $('game').hidden=true;$('setup').hidden=false;
+      $('start').focus();$('setup').scrollIntoView({block:'start',behavior:'auto'});
+    }
+    $('start').addEventListener('click',()=>start(Number(document.querySelector('input[name="mode"]:checked').value)));
+    $('continue').addEventListener('click',continueGame);
+    $('restart').addEventListener('click',()=>start(activePairs.length));
+    $('play-again').addEventListener('click',()=>start(activePairs.length));
+    $('change-mode').addEventListener('click',changeMode);
+    $('finish-mode').addEventListener('click',changeMode);
+  })();
+  </script>
+</body>
+</html>
